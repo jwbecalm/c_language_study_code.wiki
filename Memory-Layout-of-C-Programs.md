@@ -9,4 +9,5 @@ A typical memory representation of C program consists of following sections.
 5. Heap
 
 as follows:
+
 ![Memory Layout](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/memoryLayoutC.jpg)
